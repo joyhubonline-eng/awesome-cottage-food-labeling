@@ -11,6 +11,7 @@ Curated links and a short **reference cheat sheet** for U.S. cottage food seller
 - **[NutritionFactsTool](https://nutritionfactstool.com/)** — Build **2016-format Nutrition Facts** (vertical, tabular, dual, linear), **from-recipe USDA rollup**, baking moisture loss, live rounding, and pre-print checks.
 - **[Ingredient List Generator](https://nutritionfactstool.com/ingredient-list-generator)** — Paste mixed grams/oz/lb recipes, **weight-order** ingredients, **Big 9 allergen** callouts, sub-ingredient help, and **“contains 2% or less”** grouping.
 - **[Cottage Food Label Maker](https://nutritionfactstool.com/cottage-food-label-maker)** — **4×3 in** cottage sticker layout, dual net weight, common **state disclaimer** blocks, and handoff from the ingredient list tool.
+- **[Blank Nutrition Facts Label (Free Printable PDF/PNG)](https://nutritionfactstool.com/blank-nutrition-facts-label)** — Watermark-free **FDA 2016** blank templates (vertical, tabular, linear, dual-column) as PDF/PNG; print as-is or fill online.
 
 ### Other label software (paid / trial)
 
